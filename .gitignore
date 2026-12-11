@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+bin/*
+!bin/LEEME.txt
+.env
+*.log
+*.bak
+*.tmp
+~$*
+ejemplos/salida/png/
+ejemplos/salida/png_word/
+.vscode/
+.idea/
+Thumbs.db

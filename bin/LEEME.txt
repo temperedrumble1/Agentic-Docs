@@ -1,0 +1,2 @@
+Coloca aqui pandoc.exe, pandoc-crossref.exe y typst.exe (no se incluyen en el repositorio).
+Ver README.md, seccion Instalacion.
