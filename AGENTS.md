@@ -19,5 +19,11 @@ Genera reportes DOCX + PDF desde Markdown. Responde al usuario en español.
 - Si cambias el código de `agentic_docs\`, prueba con el ejemplo mínimo y anota el cambio en `CHANGELOG.md`.
 - Word COM: nunca mates procesos WINWORD; con figuras gigantes no uses `-ActualizarIndices` sin vigilar el tiempo.
 
+## Mantener actualizado GitHub (solo el propietario)
+Este repositorio es público y está en GitHub. La copia de GitHub solo cambia cuando alguien la sube.
+Cada cierto tiempo, y siempre después de cambios importantes, el propietario debe hacer commit y push para que GitHub no quede atrasado.
+Antes de subir, revisa que no entren tokens, contraseñas, rutas con nombres de usuario ni datos de otros proyectos.
+Un agente solo hace push si el propietario se lo pide, y nunca con `--force`. Quien no sea propietario propone sus cambios con un fork o un pull request.
+
 ## Dónde está cada cosa
 `construir.py` (entrada) → `reporte_docx_estilo.py` (preparación del Markdown, portada, índice, ecuaciones) → `reporte_docx.py` (motor python-docx) + `estilo_docx.py` (estilos académicos, OMML) ; PDF: `pdf_typst.py` (pandoc → Typst, plantilla `ext\ilm_dl`).
